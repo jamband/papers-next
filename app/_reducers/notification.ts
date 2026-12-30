@@ -9,8 +9,7 @@ export const initialState: State = {
 };
 
 export type Action =
-  | { type: "notification"; payload: State }
-  | { type: "clear" };
+  { type: "notification"; payload: State } | { type: "clear" };
 
 export type Dispatch = (action: Action) => void;
 
